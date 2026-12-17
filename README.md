@@ -17,7 +17,7 @@ La salvarea cheii și o dată pe zi, pluginul trimite la `https://api.mentorsync
 
 ## Instalare
 
-Descarcă arhiva zip din [Releases](../../releases), încarc-o la Module > Adaugă > Încarcă modul, apoi deschide WooCommerce > MentorSync.
+Cu Composer: `composer require mentorsync/mentorsync-woocommerce`, sau descarcă arhiva zip din [Releases](../../releases), încarc-o la Module > Adaugă > Încarcă modul, apoi deschide WooCommerce > MentorSync.
 
 Necesită WordPress 6.4+, WooCommerce 8.9+, PHP 7.4+.
 
