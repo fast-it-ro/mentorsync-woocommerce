@@ -3,7 +3,7 @@
  * Plugin Name:       MentorSync pentru WooCommerce
  * Plugin URI:        https://mentorsync.ro/
  * Description:       Leagă magazinul de contul MentorSync, care va trimite comenzile în WinMENTOR. Acces anticipat: deocamdată pluginul verifică doar cheia de cont și nu trimite nicio comandă.
- * Version:           0.1.1
+ * Version:           0.1.2
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MENTORSYNC_WC_VERSION', '0.1.1' );
+define( 'MENTORSYNC_WC_VERSION', '0.1.2' );
 define( 'MENTORSYNC_WC_FILE', __FILE__ );
 if ( ! defined( 'MENTORSYNC_API_URL' ) ) {
 	// Can be set in wp-config.php for testing against another server.

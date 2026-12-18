@@ -1,12 +1,12 @@
 {
-    "name": "mentorsync/mentorsync-woocommerce",
+    "name": "fast-it/mentorsync-woocommerce",
     "description": "Acces anticipat: leagă WooCommerce de MentorSync, care va trimite comenzile în WinMENTOR și va aduce înapoi stocul. 0.1.0 verifică doar cheia contului.",
     "type": "wordpress-plugin",
     "keywords": ["woocommerce", "wordpress", "winmentor", "romania", "contabilitate", "erp"],
     "homepage": "https://mentorsync.ro/",
     "license": "GPL-2.0-or-later",
-    "authors": [{"name": "MentorSync", "homepage": "https://mentorsync.ro/"}],
-    "support": {"issues": "https://github.com/gondas33/mentorsync-woocommerce/issues", "source": "https://github.com/gondas33/mentorsync-woocommerce"},
+    "authors": [{"name": "Fast IT", "homepage": "https://fast-it.ro/"}],
+    "support": {"issues": "https://github.com/fast-it-ro/mentorsync-woocommerce/issues", "source": "https://github.com/fast-it-ro/mentorsync-woocommerce"},
     "require": {"php": ">=7.4", "composer/installers": "^1.0 || ^2.0"},
     "extra": {"installer-name": "mentorsync-woocommerce"}
 }
